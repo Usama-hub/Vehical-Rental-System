@@ -1,0 +1,4 @@
+103|Bike|200|4 1 2025|6 1 2025|RENTED|Renter:Raza
+103|Bike|200|10 1 2025|RETURNED|Days:6|Fine:2000|Total:3200|Renter:Raza
+102|Truck|800|3 2 2025|6 3 2025|RENTED|Renter:Hamza
+102|Truck|800|10 3 2025|RETURNED|Days:35|Fine:2000|Total:30000|Renter:Hamza
